@@ -11,7 +11,7 @@ import './App.css'
 import Login from './Login'
 import Register from './Register'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://smart-energy-monitoring-system-c3b2.onrender.com/api'
 
 const defaultAppliances = [
   { name: 'Air Conditioner', watts: 1500, hours: 2 },
